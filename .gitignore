@@ -1,0 +1,10 @@
+# Personal data never goes to GitHub: it lives in Google Drive and on this laptop only.
+data.json
+data.json.*
+config.json
+*.bak
+*.tmp
+*.log
+*.lnk
+index.before-glass.html
+server.before-glass.js
